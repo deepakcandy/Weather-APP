@@ -1,0 +1,458 @@
+*,*::before,*::after{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+:root{
+    --font-color-nav:white;
+    --font-color-search-inpBtn:white;
+    --font-color-databox-1-:white;
+    --font-color-databox-2-:white;
+    --font-color-dateTime-:white;
+}
+body{
+    height:100vh;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    scroll-behavior: smooth;
+}
+.parent-for-all{
+    background-image: url(./weatherAppSRD/mained-bg.jpg.jpg);
+    background-size:cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    min-height:100%;
+    width:100%;
+    overflow-x: hidden;
+    /* background: rgba(0,0,0,0.2); */
+}
+
+/* NAV-BAR START HERE........................ */
+
+.nav-parent{
+    height: 12%;
+    width:100%;
+    /* border:1px solid black; */
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    position:fixed;
+}
+
+/* Name and Logo start here................... */
+.log-text-parent{
+    width:50%;
+    height:100%;
+    /* border:1px solid black; */
+    display:flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left:5%;
+    gap:7%;
+}
+.app-logo{
+    height:100%;
+    width:20%;
+    mix-blend-mode: multiply;
+    filter:drop-shadow(0 0 6px rgba(0,0,0,0.5));
+}
+.app-name{
+    font-size:3em;
+    color:var(--font-color-nav);
+}
+
+/* HOME-CONTACT-ABOUT START HERE */
+.home-contact-about{
+    height:100%;
+    width:50%;
+    /* border:1px solid black; */
+}
+.list{
+    height:100%;
+    width:100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+.list .list-item{
+    font-size:1.8em;
+    font-weight: 900;
+}
+.list > .list-item >.list-anchor{
+    text-decoration: none;
+    color:var(--font-color-nav);
+}
+/* main-content-start-here */
+.main-content{
+    padding-top:7%;
+    height:100vh;
+    width:100%;
+    display:flex;
+    /* border:1px solid black; */
+}
+
+/* sec-1 */
+.section-1-parent{
+    height:100%;
+    width:60%;
+    /* border:1px solid black; */
+    display:flex;
+    align-items: center;
+    justify-content:center;
+}
+.section-1{
+    height:100%;
+    width:100%;;
+    /* border:1px solid black; */
+    display:flex;
+    align-items:center;
+    /* justify-content: center; */
+    flex-direction: column;
+}
+/* sec-box */
+.search-box{
+    height:10%;
+    width:100%;
+    /* border:1px solid black; */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:1em;
+}
+
+/* sec-1 input -search-box */
+#cityInput{
+    height:70%;
+    width:60%;
+    border-radius: 5px;
+    padding-left:9em;
+    font-size:1.5em;
+    font-weight:900;
+    color:var(--font-color-search-inpBtn);
+    outline:none;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(0px);
+}
+#cityInput::placeholder{
+     color:var(--font-color-search-inpBtn);
+}
+#cityInput:focus{
+    outline:none;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(0px);
+}
+#searchBtn{
+    height:70%;
+    width:10%;
+    font-weight:900;
+    border-radius:5px;
+    color:var(--font-color-search-inpBtn);
+    background:rgba(255,255,255,0.2);
+    border:none;
+    font-size:1em;
+}
+/* DATA box-start Here............ */
+.data-box{
+    height:90%;
+    width:100%;
+    /* border:1px solid black; */
+    display: flex;
+    flex-direction: column;
+}
+.data-box-1{
+   height:20%;
+   width:100%;
+   /* border: 1px solid black; */
+   padding-left: 1em;
+       display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.box1{
+    height:70%;
+    width:90%;
+    /* border:1px solid black; */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size:2em;
+    color:var(--font-color-databox-1-);
+}
+.box2{
+    height:30%;
+    width:90%;
+    /* border:1px solid black; */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:1.5em;
+    color:var(--font-color-databox-1-);
+}
+
+/* box-2................... */
+.data-box-2{
+    height:80%;
+    width:100%;
+    /* border: 1px solid red; */
+    position:relative
+}
+.box3,.box4,.box5,.box6,.box7,.box8,.box9{
+    height:30%;
+    width:25%;
+    border:1px solid rgba(255,255,255,0.4);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:1em;
+    position:absolute;
+    border-radius: 10px;
+    color:var(--font-color-databox-2-);
+    font-size:1.4em;
+    background:rgba(255,255,255,0.2) ;
+    /* filter:blur(1px); */
+
+}
+.box3{
+    right:40%;
+    top:27%;
+}
+.box4{
+    right:1%;
+    top:5%;
+}
+.box5{
+    right:1%;
+    top:37%;
+}
+.box6{
+    right:23%;
+    bottom:0%;
+}
+.box7{
+    bottom:0%;
+    left:23%;
+}
+.box8{
+    top:37%;
+    left:1%;
+}
+.box9{
+    top:5%;
+    left:1%;
+}
+.box3:hover,.box4:hover,.box5:hover,.box6:hover,.box7:hover,.box8:hover,.box9:hover{
+    transition: all 1s ease-in-out;
+     transform:scaleX(1.1);
+    color:rgb(1, 255, 1);
+}
+/* second-main-section-start-here..................... */
+.section-2{
+   height:100%;
+   width:40%;
+   /* border:1px solid black; */
+}
+#dates{
+    height:50%;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:var(--font-color-dateTime-);
+    /* border:1px solid black; */
+}
+.dates-box1{
+    height:30%;
+    width:100%;
+    display:flex;
+    align-items: center;
+    /* justify-content: center; */
+    padding-left:2.5em;
+}
+.dates-box2{
+    height:70%;
+    width:100%;
+    display:flex;
+     justify-content:center;
+    flex-direction: column;
+    line-height:4em;
+    padding-left:2.5em;
+    gap:10px;
+}
+/* second-logo */
+.animation{
+    height:50%;
+    width:100%;
+    /* display:flex; */
+}
+#second-logo,#second-logo1,#second-logo2,#second-logo3{
+    height:40%;
+    width:40%;
+}
+
+/* parent-for-all-2 */
+.parent-for-second{
+    height:100vh;
+    width:100%;
+    /* background: url(./weatherAppSRD/cartoon-smoke-illustrated.jpg);
+    background-position:center;
+    background-size:cover; */
+    padding-top:7%;
+     background:rgba(0,0,0,0.2);
+     display:flex;
+}
+.left{
+    height:100%;
+    width:50%;
+    /* border:1px solid green; */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.hone{
+    color:white;
+}
+.para{
+    height:50%;
+    width:80%;
+    /* border:1px solid green; */
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    font-size:2.5em;
+    color:burlywood;
+}
+/* right -side */
+.right{
+    height:100%;
+    width:50%;
+    /* border:1px solid green; */
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+#image-container{
+    width:750px;
+    height:650px;
+    display:flex;
+    align-items:center;
+    justify-content: space-evenly;
+    /* background:#000; */
+    background-color:rgba(0,0,0,0.5);
+    padding:10px;
+    border-radius:10px;
+
+}
+#slider-image{
+ width:80%;
+ height:100%;
+}
+.btn-r{
+    font-size:4rem;
+    color:white;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+    /* background:url(./weatherAppSRD/clear.jpg.jpg); */
+}
+.parent-third-page{
+    height:100vh;
+    width:100%;
+    /* border:1px solid green; */
+    padding-top: 7%;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background: rgba(0,0,0,0.2);
+}
+.contact-box{
+   height:90%;
+   width:80%;
+   /* border:1px solid green; */
+   display: flex;
+   /* justify-content: center */
+   align-items:center;
+   flex-direction:column;
+}
+.contact-hone{
+    height:10%;
+    width:50%;
+    /* border:1px solid red; */
+    font-size:1.5rem;
+    font-weight: 900;
+    text-align: center;
+    background-image:linear-gradient(90deg,rgb(3, 248, 3),white,red);
+    background-clip: text;
+    color:transparent;
+}
+.contact-para{
+    height:50%;
+    width:90%;
+    /* border:1px solid green; */
+    display:flex;
+    justify-content: center;
+    align-items:flex-start;
+    flex-direction:column;
+    font-size:2.5rem;
+    color:white;
+}
+.form-submission{
+    height:40%;
+    width:80%;
+    /* border:1px solid yellow; */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.form-parent{
+    height:100%;
+    width:90%;
+    /* border:1px solid red; */
+    display:flex;
+    flex-direction: column;
+    padding-left:20%;
+}
+.form{
+    height:100%;
+    width:100%;
+}
+#text-area{
+  height:80%;
+  width:50%;
+  background:rgba(1,1,1,0.2);
+  backdrop-filter:blur(1px);
+  font-size:1.5em;
+  color:white;
+}
+.input-box{
+    height:40px;
+    width:65%;
+    font-size:1.5em;
+    color:white;
+}
+#name{
+    height:80%;
+    width:50%;
+    background: rgba(0,0,0,0.2);
+    border:0.5px solid white;
+    border-radius:10px;
+}
+#name:focus{
+    background:rgba(0,0,0,0.2);
+    color:white;
+}
+.btn-third{
+    font-size:1.4em;
+    height:25%;
+    width:15%;
+    background:rgba(0,0,0,0.2);
+    color:white;
+    border:0.5px solid white;
+    border-radius:10px;
+}

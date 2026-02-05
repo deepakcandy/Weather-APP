@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- linked file -->
+     <link rel="stylesheet" href="./weatherApp.css">
+     <!-- script files -->
+      <script src="./weatherApp.js" defer></script>
+      <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+      <!-- <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script> -->
+</head>
+<body>
+    <div class="parent-for-all" id="pp">
+  
+        <nav class="nav-parent">
+            <section class="log-text-parent">
+              <img src="./weatherAppSRD/logo3.jpg.jpg" alt="APP LOGO" class="app-logo">
+              <h1 class="app-name">WEATHER APP</h1>
+            </section>
+            <section class="home-contact-about">
+               <ul class="list">
+                <li class="list-item"><a href="#home-page" class="list-anchor">HOME</a></li>
+                <li class="list-item"><a href="#about-us" class="list-anchor">ABOUTUS</a></li>
+                <li class="list-item"><a href="#contact-page" class="list-anchor">CONTACT</a></li>
+               </ul>
+            </section>
+        </nav>
+
+ <!-- main-content start here ........................ -->
+
+<main class="main-content" id="home-page">
+ 
+    <div class="section-1-parent">
+
+    <section class="section-1">
+     <div class="search-box">
+     <input type="text" id="cityInput" placeholder="Enter City Name">
+     <button  id="searchBtn">Search</button>
+     </div>
+     
+     <div class="data-box">
+        <div class="data-box-1">
+        <div class="box1"><h2 id="city"></h2></div>
+         <div class="box2"><p id="status"></p></div>
+         </div>
+         <div class="data-box-2">
+        <div class="box3">
+            <h2>weather</h2>
+            <p id="desc"></p></div>
+        <div class="box4">
+            <h2>Temp</h2>
+            <p id="temp"></p></div>
+        <div class="box5">
+            <h2>Min-Temp</h2>
+            <p id="temp-min"></p></div>
+        <div class="box6">
+            <h2>Max-Temp</h2>
+            <p id="temp-max"></p></div>
+        <div class="box7">
+            <h2>Wind-Speed</h2>
+            <p id="wind-speed"></p></div>
+        <div class="box8">
+            <h2>Sun-Rise</h2>
+            <p id="sun-rise"></p></div>
+        <div class="box9">
+            <h2>Sun-Set</h2>
+            <p id="sun-set"></p></div>
+        </div>
+       </div>
+
+       </section>
+
+       </div>
+
+       <section class="side-box-animation section-2">
+         <div id="dates">
+            <div class="dates-box1">
+            <h1 id="date"></h1>
+            </div>
+            <div class="dates-box2">
+                <h1>Check Today Weather Report :</h1>
+              <h1 id="element"></h1>
+              </div>
+         </div>
+         <div class="animation">
+            <img src="./weatherAppSRD/second-logo2.jpg.png" alt="logo" id="second-logo">
+            <img src="./weatherAppSRD/second-logo2.jpg.png" alt="logo" id="second-logo1">
+            <img src="./weatherAppSRD/second-logo2.jpg.png" alt="logo" id="second-logo2">
+            <img src="./weatherAppSRD/second-logo2.jpg.png" alt="logo" id="second-logo3">
+       
+         </div>
+       </section>
+</main>
+
+<!-- second-page -->
+ <div class="parent-for-second" id="about-us">
+      <div class="left">
+        <div class="para">
+            <h1 class="hone">ABOUT US</h1>
+        <p>We provide fast, accurate, and real-time weather updates to help you plan your day with confidence.
+        Our app delivers clear forecasts, live conditions, and essential weather insights in seconds.</p>
+        </div>
+      </div>
+      <div class="right">
+        <div id="image-container">
+              <button id="prev-btn" class="btn-r">&#60</button>
+              <img src="./weatherAppSRD/thunder.jpg.jpg" alt="thunder-Image" id="slider-image">
+              <button id="after-btn" class="btn-r">&#62</button>
+        </div>
+      </div>
+ </div>
+
+ <div class="parent-third-page" id="contact-page">
+    <div class="contact-box">
+        <div class="contact-hone"><h1 class="hone-child">CONTACT</h1></div>
+
+        <div class="contact-para">
+          <p>Have questions or feedback about the weather in your city?</p>
+          <p>We're here to help! Reach out anytime and we'll get back to you as soon as possible.</p>
+
+           <p>📍 Accurate updates</p>
+          <p>⚡ Fast support</p>
+           <p>🌤️ Simple & reliable weather info</p>
+        </div>
+
+        <div class="form-submission">
+            <div class="form-parent">
+            <form id="form-submits" method="post">
+                <legend>form</legend>
+                <textarea name="FeedBack" id="text-area" placeholder="Give's your Feedback guys It's help's us Improve This APP"></textarea>
+                <div class="input-box">
+                <label for="name" class="label">Your name : </label>
+                <input type="text" name="names" id="name">
+                </div>
+                <button type="sumit" class="btn-third">SUBMIT</button>
+            </form>
+            <p id="alert-msg"></p>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+
+  
+<!-- typeScript -->
+ <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+</body>
+</html>
